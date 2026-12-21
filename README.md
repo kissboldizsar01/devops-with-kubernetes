@@ -4,5 +4,5 @@
 
 ### Chapter 2
 
-- [1.1.](https://github.com/kissboldizsar01/REPO_NEVE/tree/1.1)
+- [1.1.](https://github.com/kissboldizsar01/devops-with-kubernetes/tree/1.1/log-output)
 
